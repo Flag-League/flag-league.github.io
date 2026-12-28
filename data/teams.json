@@ -62,6 +62,15 @@
       "country": "DE",
       "aliases": ["haix-la-chapelle", "PLC", "HLC"],
       "events": {}
+    },
+    {
+      "id": "h4tum",
+      "name": "h4tum",
+      "web": "https://h4tum.de/",
+      "logo_url": "https://qr.h4tum.de/h4tum_logo.png",
+      "description": "CTF team from TU Munich",
+      "country": "DE",
+      "events": {}
     }
   ]
 }
